@@ -197,3 +197,14 @@ GitHub: [sridevadharshini-ui](https://github.com/sridevadharshini-ui)
 ---
 
 **NIRA – Your Safety Companion**
+
+## 📸 Project Screenshots
+
+### Desktop Dashboard
+![NIRA Dashboard](screenshots/dashboard.png)
+
+### Emergency Contacts
+![Emergency Contacts](screenshots/emergency-contacts.png)
+
+### Mobile Responsive View
+![Mobile View](screenshots/mobile-view.png)
