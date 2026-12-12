@@ -8,17 +8,25 @@
     <title>NIRA | Women Safety</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- NAVIGATION BAR -->
+    <!-- MOBILE HEADER -->
 
-    <header class="navbar">
+    <header class="mobile-header">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
 
         <div class="logo">
             <span class="logo-icon">N</span>
-
             <div>
                 <h2>NIRA</h2>
                 <small>Your Safety Companion</small>
@@ -30,123 +38,235 @@
     </header>
 
 
-    <main class="container">
+    <!-- SIDEBAR -->
 
-        <!-- WELCOME SECTION -->
+    <aside class="sidebar" id="sidebar">
 
-        <section class="welcome">
+        <div class="sidebar-brand">
 
-            <p class="greeting">
-                YOUR PERSONAL SAFETY SPACE
-            </p>
+            <span class="logo-icon">N</span>
 
-            <h1>Hello, <span>Welcome!</span> 👋</h1>
-
-            <p>
-                Your safety matters. We're here to support you.
-            </p>
-
-        </section>
-
-
-        <!-- SOS SECTION -->
-
-        <section class="sos-section">
-
-            <div class="sos-card">
-
-                <span class="status">
-                    ● SAFETY ASSISTANCE
-                </span>
-
-                <h2>Need help?</h2>
-
-                <p>
-                    Press the button below to start an emergency alert.
-                </p>
-
-                <button class="sos-button" id="sosButton">
-                    <span>SOS</span>
-                </button>
-
-                <p class="sos-note">
-                    Emergency assistance at your fingertips
-                </p>
-
+            <div>
+                <h2>NIRA</h2>
+                <small>Your Safety Companion</small>
             </div>
 
-        </section>
+        </div>
 
 
-        <!-- QUICK ACCESS -->
-
-        <section class="quick-actions">
-
-            <h2>Quick Access</h2>
-
-            <div class="action-grid">
-
-                <div class="action-card" id="locationCard">
-
-                    <div class="action-icon pink">📍</div>
-
-                    <h3>My Location</h3>
-
-                    <p>Share your location</p>
-
-                </div>
+        <div class="sidebar-label">
+            MAIN MENU
+        </div>
 
 
-                <div class="action-card" id="contactsCard">
+        <nav class="sidebar-nav">
 
-                    <div class="action-icon purple">👥</div>
+            <button class="nav-link active" data-section="dashboardSection">
+                <span>⌂</span>
+                Dashboard
+            </button>
 
-                    <h3>Trusted Contacts</h3>
+            <button class="nav-link" data-section="sosSection">
+                <span>🚨</span>
+                Smart SOS
+            </button>
 
-                    <p>Your emergency circle</p>
+            <button class="nav-link" data-section="locationSection">
+                <span>📍</span>
+                My Location
+            </button>
 
-                </div>
+            <button class="nav-link" data-section="contactsSection">
+                <span>👥</span>
+                Emergency Contacts
+            </button>
+
+            <button class="nav-link" data-section="aiSection">
+                <span>🤖</span>
+                AI Assistant
+            </button>
+
+            <button class="nav-link" data-section="tipsSection">
+                <span>🛡️</span>
+                Safety Tips
+            </button>
+
+        </nav>
 
 
-                <div class="action-card" id="aiCard">
+        <div class="sidebar-bottom">
 
-                    <div class="action-icon blue">🤖</div>
-
-                    <h3>AI Assistant</h3>
-
-                    <p>Get safety guidance</p>
-
-                </div>
-
-
-                <div class="action-card" id="tipsCard">
-
-                    <div class="action-icon orange">🛡️</div>
-
-                    <h3>Safety Tips</h3>
-
-                    <p>Learn safety practices</p>
-
-                </div>
-
+            <div class="sidebar-reminder">
+                <span>💗</span>
+                <p>Your safety matters. Stay aware and stay confident.</p>
             </div>
 
-        </section>
+            <p class="sidebar-footer">
+                NIRA © 2026
+            </p>
+
+        </div>
+
+    </aside>
 
 
-        <!-- TRUSTED EMERGENCY CONTACTS -->
+    <!-- MOBILE OVERLAY -->
 
-        <section class="contacts-section" id="contactsSection">
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
-            <div class="section-heading">
 
-                <div>
+    <!-- MAIN CONTENT -->
 
-                    <p class="section-label">
-                        YOUR SAFETY CIRCLE
+    <main class="main-content">
+
+        <div class="dashboard-container">
+
+
+            <!-- DASHBOARD SECTION -->
+
+            <section class="page-section active" id="dashboardSection">
+
+                <!-- TOP HEADER -->
+
+                <div class="topbar">
+
+                    <div>
+                        <p class="greeting">YOUR PERSONAL SAFETY SPACE</p>
+                        <h1>Hello, Welcome! 👋</h1>
+                        <p>Your safety matters. We're here to support you.</p>
+                    </div>
+
+                    <div class="topbar-date">
+                        <span>💜</span>
+                        <p>Stay Safe, Stay Strong</p>
+                    </div>
+
+                </div>
+
+
+                <!-- SOS SECTION -->
+
+                <section class="sos-section" id="sosSection">
+
+                    <div class="sos-card">
+
+                        <span class="status">
+                            ● SAFETY ASSISTANCE
+                        </span>
+
+                        <h2>Need help?</h2>
+
+                        <p>
+                            Press the button below to start an emergency alert.
+                        </p>
+
+                        <button class="sos-button" id="sosButton">
+                            <span>SOS</span>
+                        </button>
+
+                        <p class="sos-note">
+                            Emergency assistance at your fingertips
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- QUICK ACCESS -->
+
+                <section class="quick-actions">
+
+                    <h2>Quick Access</h2>
+
+                    <p class="section-description">
+                        Access your essential safety features.
                     </p>
 
-                    <h2>Trusted Contacts</h2>
+                    <div class="action-grid">
+
+                        <div class="action-card" id="locationCard" data-target="locationSection">
+
+                            <div class="action-icon pink">📍</div>
+
+                            <h3>My Location</h3>
+
+                            <p>Check your current location</p>
+
+                        </div>
+
+
+                        <div class="action-card" id="contactsCard" data-target="contactsSection">
+
+                            <div class="action-icon purple">👥</div>
+
+                            <h3>Trusted Contacts</h3>
+
+                            <p>Your emergency circle</p>
+
+                        </div>
+
+
+                        <div class="action-card" id="aiCard" data-target="aiSection">
+
+                            <div class="action-icon blue">🤖</div>
+
+                            <h3>AI Assistant</h3>
+
+                            <p>Get safety guidance</p>
+
+                        </div>
+
+
+                        <div class="action-card" id="tipsCard" data-target="tipsSection">
+
+                            <div class="action-icon orange">🛡️</div>
+
+                            <h3>Safety Tips</h3>
+
+                            <p>Learn safety practices</p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SUPPORT CARD -->
+
+                <section class="support-card">
+
+                    <div>
+
+                        <span>💗 A LITTLE REMINDER</span>
+
+                        <h3>
+                            You deserve to feel safe, wherever you go.
+                        </h3>
+
+                        <p>
+                            Stay aware. Stay confident. Stay connected.
+                        </p>
+
+                    </div>
+
+                    <div class="heart">♡</div>
+
+                </section>
+
+            </section>
+
+
+            <!-- EMERGENCY CONTACTS SECTION -->
+
+            <section class="page-section" id="contactsSection">
+
+                <div class="page-heading">
+
+                    <p class="section-label">YOUR SAFETY CIRCLE</p>
+
+                    <h1>Trusted Contacts 👥</h1>
 
                     <p class="section-description">
                         People who can support you during emergencies.
@@ -154,273 +274,356 @@
 
                 </div>
 
-            </div>
 
+                <div class="contact-form">
 
-            <div class="contact-form">
+                    <h3>Add Emergency Contact</h3>
 
-                <h3>Add Emergency Contact</h3>
+                    <input
+                        type="text"
+                        id="contactName"
+                        placeholder="Enter contact name"
+                        maxlength="50"
+                    >
 
-                <input
-                    type="text"
-                    id="contactName"
-                    placeholder="Enter contact name"
-                    maxlength="50"
-                >
+                    <input
+                        type="tel"
+                        id="contactPhone"
+                        placeholder="Enter 10-digit mobile number"
+                        maxlength="10"
+                    >
 
-                <input
-                    type="tel"
-                    id="contactPhone"
-                    placeholder="Enter 10-digit mobile number"
-                    maxlength="10"
-                >
+                    <button type="button" id="addContactBtn">
+                        + Add Contact
+                    </button>
 
-                <button type="button" id="addContactBtn">
-                    + Add Contact
-                </button>
-
-                <p id="contactMessage" aria-live="polite"></p>
-
-            </div>
-
-
-            <div class="contacts-list">
-
-                <h3>My Emergency Circle</h3>
-
-                <div id="contactList">
-
-                    <!-- Contacts appear here -->
+                    <p id="contactMessage" aria-live="polite"></p>
 
                 </div>
 
-            </div>
 
-        </section>
+                <div class="contacts-list">
 
+                    <h3>My Emergency Circle</h3>
 
-        <!-- NIRA LIVE GPS LOCATION -->
+                    <div id="contactList"></div>
 
-        <section class="location-section" id="locationSection">
-
-            <p class="section-label">
-                LOCATION ASSISTANCE
-            </p>
-
-            <h2>My Current Location 📍</h2>
-
-
-            <div class="location-card">
-
-                <div class="location-icon">
-                    📍
                 </div>
 
+            </section>
 
-                <div class="location-details">
 
-                    <h3>Find My Location</h3>
+            <!-- LOCATION SECTION -->
 
-                    <p id="locationStatus" aria-live="polite">
-                        Tap below to check your current location.
+            <section class="page-section" id="locationSection">
+
+                <div class="page-heading">
+
+                    <p class="section-label">LOCATION ASSISTANCE</p>
+
+                    <h1>My Current Location 📍</h1>
+
+                    <p class="section-description">
+                        Find your current location whenever you need it.
                     </p>
 
                 </div>
 
 
-                <button id="getLocationBtn">
-                    Get Location
-                </button>
+                <div class="location-card">
 
-            </div>
+                    <div class="location-icon">
+                        📍
+                    </div>
 
+                    <div class="location-details">
 
-            <div id="locationResult" class="location-result">
+                        <h3>Find My Location</h3>
 
-            </div>
+                        <p id="locationStatus" aria-live="polite">
+                            Tap below to check your current location.
+                        </p>
 
-        </section>
+                    </div>
 
+                    <button id="getLocationBtn">
+                        Get Location
+                    </button>
 
-        <!-- SUPPORT CARD -->
-
-        <!-- NIRA AI SAFETY ASSISTANT -->
-
-<section class="ai-section" id="aiSection">
-
-    <div class="section-heading">
-
-        <p class="section-label">YOUR PERSONAL AI COMPANION</p>
-
-        <h2>NIRA AI Assistant 🤖</h2>
-
-        <p class="section-description">
-            Ask questions and get helpful safety guidance.
-        </p>
-
-    </div>
+                </div>
 
 
-    <div class="ai-chat-container">
+                <div id="locationResult" class="location-result"></div>
 
-        <!-- CHAT HEADER -->
-
-        <div class="ai-chat-header">
-
-            <div class="ai-avatar">N</div>
-
-            <div>
-                <h3>NIRA Assistant</h3>
-                <p>● Safety guidance assistant</p>
-            </div>
-
-        </div>
-
-<!-- CLEAR CHAT BUTTON -->
-<div class="chat-actions">
-    <button id="clearChatBtn" class="clear-chat-btn">
-        🗑️ Clear Chat
-    </button>
-</div>
-
-<!-- CHAT MESSAGES -->
-<div class="chat-messages" id="chatMessages">
-
-    <div class="bot-message">
-        Hello! 👋 I'm NIRA, your personal safety assistant.
-
-        <br><br>
-
-        How can I help you today?
-    </div>
-
-</div>
-
-        <!-- CHAT MESSAGES -->
-
-        <div class="chat-messages" id="chatMessages">
-            
-</div>
+            </section>
 
 
-        <!-- QUICK QUESTIONS -->
+            <!-- AI ASSISTANT SECTION -->
 
-        <div class="quick-questions">
+            <section class="page-section" id="aiSection">
 
-            <button class="suggestion-btn"
-                data-question="How can I stay safe while travelling alone?">
+                <div class="page-heading">
 
-                🚕 Travel Safety
+                    <p class="section-label">YOUR PERSONAL AI COMPANION</p>
 
-            </button>
+                    <h1>NIRA AI Assistant 🤖</h1>
 
-            <button class="suggestion-btn"
-                data-question="What should I do if someone follows me?">
+                    <p class="section-description">
+                        Ask questions and get helpful safety guidance.
+                    </p>
 
-                🚨 Emergency Guidance
-
-            </button>
-
-            <button class="suggestion-btn"
-                data-question="Give me some personal safety tips.">
-
-                🛡️ Safety Tips
-
-            </button>
-
-        </div>
+                </div>
 
 
-        <!-- CHAT INPUT -->
+                <div class="ai-chat-container">
 
-        <div class="chat-input-area">
+                    <!-- CHAT HEADER -->
 
-            <input
-                type="text"
-                id="chatInput"
-                placeholder="Ask NIRA anything about safety..."
-                maxlength="500"
-            >
+                    <div class="ai-chat-header">
 
-            <button id="sendMessageBtn">
-                ➤
-            </button>
+                        <div class="ai-avatar">N</div>
 
-        </div>
+                        <div>
+                            <h3>NIRA Assistant</h3>
+                            <p>● Safety guidance assistant</p>
+                        </div>
 
-        <p class="ai-disclaimer">
-            NIRA provides general safety guidance, not a replacement
-            for emergency services.
-        </p>
+                    </div>
 
-    </div>
 
-</section>
+                    <!-- CHAT ACTIONS -->
 
-        <section class="support-card">
+                    <div class="chat-actions">
 
-            <div>
+                        <button id="clearChatBtn" class="clear-chat-btn">
+                            🗑️ Clear Chat
+                        </button>
 
-                <span>💗 A LITTLE REMINDER</span>
+                    </div>
 
-                <h3>
-                    You deserve to feel safe, wherever you go.
-                </h3>
+
+                    <!-- CHAT MESSAGES -->
+
+                    <div class="chat-messages" id="chatMessages"></div>
+
+
+                    <!-- QUICK QUESTIONS -->
+
+                    <div class="quick-questions">
+
+                        <button class="suggestion-btn"
+                            data-question="How can I stay safe while travelling alone?">
+                            🚕 Travel Safety
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="What should I do if someone follows me?">
+                            🚨 Emergency Guidance
+                        </button>
+
+                        <button class="suggestion-btn"
+                            data-question="Give me some personal safety tips.">
+                            🛡️ Safety Tips
+                        </button>
+
+                    </div>
+
+
+                    <!-- CHAT INPUT -->
+
+                    <div class="chat-input-area">
+
+                        <input
+                            type="text"
+                            id="chatInput"
+                            placeholder="Ask NIRA anything about safety..."
+                            maxlength="500"
+                        >
+
+                        <button id="sendMessageBtn">
+                            ➤
+                        </button>
+
+                    </div>
+
+
+                    <p class="ai-disclaimer">
+                        NIRA provides general safety guidance, not a replacement
+                        for emergency services.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- SAFETY TIPS SECTION -->
+
+            <section class="page-section" id="tipsSection">
+
+                <div class="page-heading">
+
+                    <p class="section-label">PERSONAL SAFETY AWARENESS</p>
+
+                    <h1>Safety Tips 🛡️</h1>
+
+                    <p class="section-description">
+                        Simple practices to help you stay alert and prepared.
+                    </p>
+
+                </div>
+
+
+                <div class="tips-grid">
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">🚶‍♀️</div>
+
+                        <h3>While Travelling</h3>
+
+                        <p>
+                            Plan your route in advance and prefer well-lit,
+                            familiar and populated areas.
+                        </p>
+
+                    </div>
+
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">📱</div>
+
+                        <h3>Stay Connected</h3>
+
+                        <p>
+                            Keep your phone charged and let a trusted person
+                            know about your travel plans.
+                        </p>
+
+                    </div>
+
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">👀</div>
+
+                        <h3>Stay Aware</h3>
+
+                        <p>
+                            Pay attention to your surroundings and trust your
+                            instincts when something feels wrong.
+                        </p>
+
+                    </div>
+
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">👥</div>
+
+                        <h3>Trusted People</h3>
+
+                        <p>
+                            Keep important emergency contacts saved and
+                            accessible on your phone.
+                        </p>
+
+                    </div>
+
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">🚨</div>
+
+                        <h3>In an Emergency</h3>
+
+                        <p>
+                            Move towards a safe public place and contact
+                            emergency services when needed.
+                        </p>
+
+                    </div>
+
+
+                    <div class="tip-card">
+
+                        <div class="tip-icon">🔒</div>
+
+                        <h3>Digital Safety</h3>
+
+                        <p>
+                            Avoid sharing your live location or personal
+                            information with people you do not trust.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="emergency-info-card">
+
+                    <span>🚨 EMERGENCY REMINDER</span>
+
+                    <h3>Need immediate help?</h3>
+
+                    <p>
+                        In India, call <strong>112</strong> for emergency assistance.
+                        NIRA is a safety-support prototype and does not directly
+                        contact emergency services.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="main-footer">
 
                 <p>
-                    Stay aware. Stay confident. Stay connected.
+                    © 2026 NIRA · Your Safety. Your Strength.
                 </p>
 
-            </div>
+            </footer>
 
-            <div class="heart">♡</div>
 
-        </section>
-
+        </div>
 
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- SMART SOS MODAL -->
 
-    <footer>
+    <div class="modal" id="sosModal">
 
-        <p>
-            © 2026 NIRA · Your Safety. Your Strength.
-        </p>
+        <div class="modal-content">
 
-    </footer>
+            <div class="sos-modal-icon">🚨</div>
 
+            <h2>Emergency SOS</h2>
 
-   <!-- NIRA SMART SOS MODAL -->
+            <p id="sosMessage">
+                Are you sure you need emergency assistance?
+            </p>
 
-<div class="modal" id="sosModal">
+            <div id="sosCountdown" class="sos-countdown">
+                5
+            </div>
 
-    <div class="modal-content">
+            <button id="confirmSOS" class="confirm-sos-btn">
+                Activate SOS
+            </button>
 
-        <div class="sos-modal-icon">🚨</div>
+            <button id="cancelSOS" class="cancel-sos-btn">
+                Cancel Emergency
+            </button>
 
-        <h2>Emergency SOS</h2>
-
-        <p id="sosMessage">
-            Are you sure you need emergency assistance?
-        </p>
-
-        <div id="sosCountdown" class="sos-countdown">
-            5
         </div>
 
-        <button id="confirmSOS" class="confirm-sos-btn">
-            Activate SOS
-        </button>
-
-        <button id="cancelSOS" class="cancel-sos-btn">
-            Cancel Emergency
-        </button>
-
     </div>
-
-</div>
 
 
     <!-- JAVASCRIPT -->
