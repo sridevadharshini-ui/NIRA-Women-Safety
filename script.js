@@ -900,7 +900,7 @@ const chatMessages = document.getElementById("chatMessages");
 const clearChatBtn = document.getElementById("clearChatBtn");
 
 
-const NIRA_API_URL = "http://127.0.0.1:8000/api/chat";
+const NIRA_API_URL = "https://nira-backend-196v.onrender.com/api/chat";
 
 const NIRA_CHAT_STORAGE_KEY = "niraChatHistory";
 
